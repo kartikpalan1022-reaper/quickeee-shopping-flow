@@ -553,6 +553,11 @@ ul, ol {
   50% { transform: scale(1.45); opacity: 0.55; }
 }
 
+@keyframes gradient-shift {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
 .hero-title {
   font-family: var(--font-display);
   font-weight: 800;
@@ -571,9 +576,11 @@ ul, ol {
 .hero-line--marker {
   display: inline-block;
   background: linear-gradient(110deg, #facc15 0%, #ff6b35 42%, #ff2d7a 100%);
+  background-size: 200% 100%;
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
+  animation: gradient-shift 5s ease-in-out infinite;
 }
 
 .hero-lede {
@@ -1044,8 +1051,8 @@ ul, ol {
 
 .product-card:hover {
   transform: translateY(-6px);
-  border-color: rgba(192, 132, 252, 0.45);
-  box-shadow: 0 32px 60px -28px rgba(0, 0, 0, 0.95), 0 0 0 1px rgba(192, 132, 252, 0.2);
+  border-color: rgba(192, 132, 252, 0.7);
+  box-shadow: 0 32px 60px -28px rgba(0, 0, 0, 0.95), 0 0 28px -4px rgba(255, 45, 122, 0.45), 0 0 0 1px rgba(192, 132, 252, 0.35);
 }
 
 .card-media {
