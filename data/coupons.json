@@ -1,0 +1,95 @@
+[
+  {
+    "code": "GULLY200",
+    "title": "₹200 off your lane haul",
+    "description": "Flat ₹200 off when your bag crosses ₹1,499.",
+    "type": "flat",
+    "value": 200,
+    "minOrder": 1499,
+    "expiry": "2028-12-31",
+    "terms": [
+      "Valid on orders of ₹1,499 or more after product discounts.",
+      "Flat ₹200 off, no upper limit on the bag value.",
+      "One coupon per order. Cannot be combined with another code.",
+      "Not valid on delivery fees or on cash-on-delivery orders above ₹4,999."
+    ]
+  },
+  {
+    "code": "FIRSTCHAOS",
+    "title": "First chaos: 15% off",
+    "description": "15% off your bag, capped at ₹300. Minimum order ₹999.",
+    "type": "percent",
+    "value": 15,
+    "maxDiscount": 300,
+    "minOrder": 999,
+    "expiry": "2028-06-30",
+    "terms": [
+      "Valid on orders of ₹999 or more after product discounts.",
+      "15% off, up to a maximum discount of ₹300.",
+      "One coupon per order. Cannot be combined with another code.",
+      "The discount is calculated on the bag subtotal after product discounts."
+    ]
+  },
+  {
+    "code": "STREET15",
+    "title": "Big bag, 15% off",
+    "description": "15% off when you cross ₹2,499, capped at ₹500.",
+    "type": "percent",
+    "value": 15,
+    "maxDiscount": 500,
+    "minOrder": 2499,
+    "expiry": "2028-03-31",
+    "terms": [
+      "Valid on orders of ₹2,499 or more after product discounts.",
+      "15% off, up to a maximum discount of ₹500.",
+      "One coupon per order. Cannot be combined with another code.",
+      "The discount is calculated on the bag subtotal after product discounts."
+    ]
+  },
+  {
+    "code": "TOOFAN500",
+    "title": "Toofan-sized saving: ₹500 off",
+    "description": "Flat ₹500 off on bags of ₹3,999 or more.",
+    "type": "flat",
+    "value": 500,
+    "minOrder": 3999,
+    "expiry": "2028-01-31",
+    "terms": [
+      "Valid on orders of ₹3,999 or more after product discounts.",
+      "Flat ₹500 off the bag subtotal.",
+      "One coupon per order. Cannot be combined with another code.",
+      "Cannot be clubbed with any other offer or street drop discount."
+    ]
+  },
+  {
+    "code": "CHAI100",
+    "title": "Chai money: ₹100 off",
+    "description": "Flat ₹100 off on bags of ₹799 or more.",
+    "type": "flat",
+    "value": 100,
+    "minOrder": 799,
+    "expiry": "2028-08-31",
+    "terms": [
+      "Valid on orders of ₹799 or more after product discounts.",
+      "Flat ₹100 off the bag subtotal.",
+      "One coupon per order. Cannot be combined with another code.",
+      "The minimum order value is checked after product discounts."
+    ]
+  },
+  {
+    "code": "REPUBLIC26",
+    "title": "Republic Day flash: 20% off",
+    "description": "20% off up to ₹600. This flash coupon was valid in January 2026.",
+    "type": "percent",
+    "value": 20,
+    "maxDiscount": 600,
+    "minOrder": 1999,
+    "expiry": "2026-01-26",
+    "terms": [
+      "This was a limited flash coupon for Republic Day 2026.",
+      "It expired on 26 January 2026 and cannot be applied now.",
+      "The original offer was 20% off, capped at ₹600, on orders of ₹1,999 or more.",
+      "Keep browsing the Available coupons for a live deal."
+    ]
+  }
+]
