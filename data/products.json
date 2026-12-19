@@ -6,9 +6,14 @@
     "category": "Tees",
     "price": 1299,
     "mrp": 1999,
-    "image": "/products/chowk-tee.jpg",
+    "image": "https://res.cloudinary.com/l9jlqk7b/image/upload/v1797717682/gully-gravity/qehkomysdhxebnksl329.jpg",
     "variantLabel": "Size",
-    "variants": ["S", "M", "L", "XL"],
+    "variants": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "badge": "LANE FAVOURITE",
     "description": "A feather-soft white tee cut boxy for long lanes and longer chai breaks."
   },
@@ -19,9 +24,14 @@
     "category": "Tees",
     "price": 1199,
     "mrp": 1899,
-    "image": "/products/rickshaw-tee.jpg",
+    "image": "https://res.cloudinary.com/l9jlqk7b/image/upload/v1797717692/gully-gravity/xjqpo3e2nmrdjsodvaps.jpg",
     "variantLabel": "Size",
-    "variants": ["S", "M", "L", "XL"],
+    "variants": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "badge": "NIGHT SHIFT",
     "description": "Deep black cotton with a back-print that glows best after the streetlights come on."
   },
@@ -32,9 +42,14 @@
     "category": "Tees",
     "price": 1399,
     "mrp": 2199,
-    "image": "/products/holi-tee.jpg",
+    "image": "https://res.cloudinary.com/l9jlqk7b/image/upload/v1797717686/gully-gravity/n4pcwzrhbb8m1obhzzdm.jpg",
     "variantLabel": "Size",
-    "variants": ["S", "M", "L", "XL"],
+    "variants": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "badge": "LUCKY CAT",
     "description": "Oversized graphic tee with cobalt ink and a very smug lucky cat on the chest."
   },
@@ -45,9 +60,14 @@
     "category": "Hoodies",
     "price": 2499,
     "mrp": 3999,
-    "image": "/products/toofan-hoodie.jpg",
+    "image": "https://res.cloudinary.com/l9jlqk7b/image/upload/v1797717695/gully-gravity/ocpgfw630rz8z2jk6kro.jpg",
     "variantLabel": "Size",
-    "variants": ["M", "L", "XL", "XXL"],
+    "variants": [
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "badge": "STORM SEASON",
     "description": "A heavyweight grey fleece hoodie built for cold rides, late shifts and drone-watching."
   },
@@ -58,9 +78,14 @@
     "category": "Outerwear",
     "price": 3499,
     "mrp": 5999,
-    "image": "/products/baaz-jacket.jpg",
+    "image": "https://res.cloudinary.com/l9jlqk7b/image/upload/v1797717676/gully-gravity/abfuwbcz4f2x8xtiz7fd.jpg",
     "variantLabel": "Size",
-    "variants": ["S", "M", "L", "XL"],
+    "variants": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "badge": "RUST SEASON",
     "description": "A clean rust bomber with a zip sleeve pocket. Pairs with denim and zero plans."
   },
@@ -71,9 +96,13 @@
     "category": "Outerwear",
     "price": 4299,
     "mrp": 6999,
-    "image": "/products/bombay-bomber.jpg",
+    "image": "https://res.cloudinary.com/l9jlqk7b/image/upload/v1797717677/gully-gravity/ijm6aobjaeaoq97qb6yu.jpg",
     "variantLabel": "Size",
-    "variants": ["S", "M", "L"],
+    "variants": [
+      "S",
+      "M",
+      "L"
+    ],
     "badge": "AFTER DARK",
     "description": "Faux leather, metal snaps and a whole lot of main-character energy."
   },
@@ -84,9 +113,15 @@
     "category": "Bottoms",
     "price": 2199,
     "mrp": 3499,
-    "image": "/products/lane-jeans.jpg",
+    "image": "https://res.cloudinary.com/l9jlqk7b/image/upload/v1797717687/gully-gravity/nm3q8ehithh1ank14yar.jpg",
     "variantLabel": "Waist",
-    "variants": ["28", "30", "32", "34", "36"],
+    "variants": [
+      "28",
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
     "badge": "DENIM DADDY",
     "description": "Mid-wash straight-fit denim with just enough room for a full day in the city."
   },
@@ -97,9 +132,14 @@
     "category": "Bottoms",
     "price": 1799,
     "mrp": 2999,
-    "image": "/products/chai-cargos.jpg",
+    "image": "https://res.cloudinary.com/l9jlqk7b/image/upload/v1797717680/gully-gravity/uvyvd1whl1m1waamjibd.jpg",
     "variantLabel": "Waist",
-    "variants": ["28", "30", "32", "34"],
+    "variants": [
+      "28",
+      "30",
+      "32",
+      "34"
+    ],
     "badge": "CHAI PROOF",
     "description": "Khaki chinos that look sharp at work and survive every roadside chai stop."
   },
@@ -110,9 +150,16 @@
     "category": "Footwear",
     "price": 3999,
     "mrp": 6499,
-    "image": "/products/sabse-aage-sneaker.jpg",
+    "image": "https://res.cloudinary.com/l9jlqk7b/image/upload/v1797717693/gully-gravity/sagcxaala0bzb1yt0ziv.jpg",
     "variantLabel": "UK Size",
-    "variants": ["UK 6", "UK 7", "UK 8", "UK 9", "UK 10", "UK 11"],
+    "variants": [
+      "UK 6",
+      "UK 7",
+      "UK 8",
+      "UK 9",
+      "UK 10",
+      "UK 11"
+    ],
     "badge": "FASTEST IN THE LANE",
     "description": "Hot red knit runners with a springy sole made for catching the last local."
   },
@@ -123,9 +170,15 @@
     "category": "Footwear",
     "price": 4299,
     "mrp": 6999,
-    "image": "/products/chowk-classic-sneaker.jpg",
+    "image": "https://res.cloudinary.com/l9jlqk7b/image/upload/v1797717681/gully-gravity/qwcm2h0b7eqwo5pjpjlt.jpg",
     "variantLabel": "UK Size",
-    "variants": ["UK 6", "UK 7", "UK 8", "UK 9", "UK 10"],
+    "variants": [
+      "UK 6",
+      "UK 7",
+      "UK 8",
+      "UK 9",
+      "UK 10"
+    ],
     "badge": "ALL WHITE",
     "description": "All-white court icons. Clean enough for a wedding, tough enough for a monsoon."
   },
@@ -136,9 +189,16 @@
     "category": "Footwear",
     "price": 2999,
     "mrp": 4999,
-    "image": "/products/metro-streak-sneaker.jpg",
+    "image": "https://res.cloudinary.com/l9jlqk7b/image/upload/v1797717688/gully-gravity/rldkyvceqwwmyvwuzqei.jpg",
     "variantLabel": "UK Size",
-    "variants": ["UK 6", "UK 7", "UK 8", "UK 9", "UK 10", "UK 11"],
+    "variants": [
+      "UK 6",
+      "UK 7",
+      "UK 8",
+      "UK 9",
+      "UK 10",
+      "UK 11"
+    ],
     "badge": "CLEAN STEP",
     "description": "Minimal white sneakers with a low profile. Easy with denim, easier with chinos."
   },
@@ -149,9 +209,13 @@
     "category": "Accessories",
     "price": 799,
     "mrp": 1199,
-    "image": "/products/nukkad-cap.jpg",
+    "image": "https://res.cloudinary.com/l9jlqk7b/image/upload/v1797717689/gully-gravity/bbjfhmzbmrgysnsvfyj6.jpg",
     "variantLabel": "Colour",
-    "variants": ["Washed Black", "Saffron", "Off White"],
+    "variants": [
+      "Washed Black",
+      "Saffron",
+      "Off White"
+    ],
     "badge": "SUN SHIELD",
     "description": "A washed cotton cap with a soft crown for sunny corners and bad hair days."
   },
@@ -162,9 +226,12 @@
     "category": "Accessories",
     "price": 1499,
     "mrp": 2499,
-    "image": "/products/gully-backpack.jpg",
+    "image": "https://res.cloudinary.com/l9jlqk7b/image/upload/v1797717685/gully-gravity/mwwnt5qilg3jshzl00lh.jpg",
     "variantLabel": "Size",
-    "variants": ["18L", "24L"],
+    "variants": [
+      "18L",
+      "24L"
+    ],
     "badge": "CARRY ON",
     "description": "A no-nonsense black daypack with a padded laptop sleeve and two deep pockets."
   },
@@ -175,9 +242,12 @@
     "category": "Accessories",
     "price": 1999,
     "mrp": 3299,
-    "image": "/products/dhoop-shades.jpg",
+    "image": "https://res.cloudinary.com/l9jlqk7b/image/upload/v1797717683/gully-gravity/dosolyqzgpsdlnotkvwu.jpg",
     "variantLabel": "Colour",
-    "variants": ["Black / Green", "Tortoise / Brown"],
+    "variants": [
+      "Black / Green",
+      "Tortoise / Brown"
+    ],
     "badge": "SHADE ON",
     "description": "Classic black frames with dark lenses. For bright afternoons and zero eye contact."
   },
@@ -188,9 +258,12 @@
     "category": "Accessories",
     "price": 999,
     "mrp": 1699,
-    "image": "/products/poori-dhoop-shades.jpg",
+    "image": "https://res.cloudinary.com/l9jlqk7b/image/upload/v1797717690/gully-gravity/sjnusdxhuxg3i9eerrki.jpg",
     "variantLabel": "Frame",
-    "variants": ["Gold / Green", "Silver / Smoke"],
+    "variants": [
+      "Gold / Green",
+      "Silver / Smoke"
+    ],
     "badge": "GOLDEN HOUR",
     "description": "Slim round metal frames with tinted lenses for golden-hour walks and train windows."
   },
@@ -201,9 +274,14 @@
     "category": "Hoodies",
     "price": 2299,
     "mrp": 3799,
-    "image": "/products/saffron-hoodie.jpg",
+    "image": "https://res.cloudinary.com/l9jlqk7b/image/upload/v1797717694/gully-gravity/no14cbi5ql3ftjjtuzzu.png",
     "variantLabel": "Size",
-    "variants": ["S", "M", "L", "XL"],
+    "variants": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "badge": "GEN-Z DROP",
     "description": "A bright saffron hoodie with a boxy cut and a soft fleece lining for cold lanes."
   },
@@ -214,9 +292,15 @@
     "category": "Bottoms",
     "price": 2499,
     "mrp": 3999,
-    "image": "/products/neon-cargo.jpg",
+    "image": "https://res.cloudinary.com/l9jlqk7b/image/upload/v1797717689/gully-gravity/rgucxrx7o2xtmm0sxijb.png",
     "variantLabel": "Waist",
-    "variants": ["28", "30", "32", "34", "36"],
+    "variants": [
+      "28",
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
     "badge": "MAIN CHARACTER",
     "description": "Baggy cargo pants with neon green panels and six deep pockets for everyday carry."
   },
@@ -227,9 +311,15 @@
     "category": "Footwear",
     "price": 3299,
     "mrp": 5499,
-    "image": "/products/retro-sneaker.jpg",
+    "image": "https://res.cloudinary.com/l9jlqk7b/image/upload/v1797717691/gully-gravity/ker268anhfgsalob6qwc.png",
     "variantLabel": "UK Size",
-    "variants": ["UK 6", "UK 7", "UK 8", "UK 9", "UK 10"],
+    "variants": [
+      "UK 6",
+      "UK 7",
+      "UK 8",
+      "UK 9",
+      "UK 10"
+    ],
     "badge": "Y2K VIBES",
     "description": "Chunky retro sneakers in white and electric pink with a bouncy sole."
   },
@@ -240,9 +330,13 @@
     "category": "Accessories",
     "price": 899,
     "mrp": 1399,
-    "image": "/products/bucket-hat.jpg",
+    "image": "https://res.cloudinary.com/l9jlqk7b/image/upload/v1797717679/gully-gravity/r4hshhnfs4e5nl7zqiy6.png",
     "variantLabel": "Colour",
-    "variants": ["Lavender", "Lime", "Black"],
+    "variants": [
+      "Lavender",
+      "Lime",
+      "Black"
+    ],
     "badge": "SUN SHIELD",
     "description": "A soft bucket hat in lavender and lime for sunny walks and bad hair days."
   },
@@ -253,9 +347,14 @@
     "category": "Tees",
     "price": 1499,
     "mrp": 2299,
-    "image": "/products/graphic-oversized.jpg",
+    "image": "https://res.cloudinary.com/l9jlqk7b/image/upload/v1797717684/gully-gravity/vaawxzbfa1iupvjrdkvg.png",
     "variantLabel": "Size",
-    "variants": ["S", "M", "L", "XL"],
+    "variants": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "badge": "Y2K PRINT",
     "description": "An oversized tee with a bold Y2K-style print in cyan and pink."
   }

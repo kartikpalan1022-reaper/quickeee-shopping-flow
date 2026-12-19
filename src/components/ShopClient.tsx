@@ -87,11 +87,11 @@ function ShopHero() {
 
         <div className="hero-art" aria-hidden="true">
           <div className="hero-card hero-card--back">
-            <img src="/products/sabse-aage-sneaker.jpg" alt="" />
+            <img src="https://res.cloudinary.com/l9jlqk7b/image/upload/v1797717693/gully-gravity/sagcxaala0bzb1yt0ziv.jpg" alt="" />
             <span className="hero-mini-tag">FASTEST IN THE LANE</span>
           </div>
           <div className="hero-card hero-card--main">
-            <img src="/products/toofan-hoodie.jpg" alt="" />
+            <img src="https://res.cloudinary.com/l9jlqk7b/image/upload/v1797717695/gully-gravity/ocpgfw630rz8z2jk6kro.jpg" alt="" />
             <div className="hero-card-tag">
               <span>STORM SEASON</span>
               <strong>Toofan Hoodie</strong>
