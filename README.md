@@ -1,0 +1,67 @@
+# GULLY GRAVITY
+
+A five-screen shopping flow built for the Quickeee engineering assignment.
+
+Store: **GULLY GRAVITY**, an original Indian streetwear store. Screens: listing, bag, coupons, checkout/payment, success.
+
+Live repo: https://github.com/kartikpalan1022-reaper/quickeee-shopping-flow
+
+## Stack
+
+- Next.js 16 (App Router), React 19, TypeScript
+- Plain global CSS (three files: globals, bag-coupons, checkout-success)
+- MongoDB driver + Zod (server routes)
+- lucide-react icons
+
+## Deviation from assignment rules
+
+The assignment says "No backend". This project adds MongoDB Atlas through server routes (`/api/products`, `/api/orders`, `/api/orders/[orderId]`). The reason: the user asked for Atlas with server routes. Payments stay fully mocked. Coupons stay a static rulebook in `data/coupons.json`. If `MONGODB_URI` is not set, products fall back to `data/products.json` and orders return `persisted: false`; the success page then uses the sessionStorage copy.
+
+## Setup
+
+```bash
+npm install
+cp .env.example .env.local
+# add your MongoDB Atlas URI to .env.local
+npm run seed        # optional, seeds 15 products
+npm run dev         # http://localhost:3000
+```
+
+## Scripts
+
+- `npm run dev` - start dev server
+- `npm run build` - production build
+- `npm run typecheck` - TypeScript check
+- `npm run seed` - upsert products into MongoDB
+
+## Environment variables
+
+- `MONGODB_URI` - MongoDB Atlas connection string (optional; app works without it)
+- `MONGODB_DB` - database name, default `gully_gravity`
+
+## Demo data
+
+- 15 products in `data/products.json` with image, brand, name, price, MRP and discount %.
+- 6 coupons in `data/coupons.json`: `GULLY200`, `FIRSTCHAOS`, `STREET15`, `TOOFAN500`, `CHAI100`, expired `REPUBLIC26`.
+
+Test payment details (mock only):
+
+- UPI ID that succeeds: `demo@upi`
+- UPI ID that fails: `fail@upi`
+- Test cards: Visa `4242 4242 4242 4242`, Mastercard `5555 5555 5555 4444`, RuPay `6521 5678 9012 3453`
+- Saved demo cards end in 4242 and 4444
+- COD is blocked above Rs. 5,000
+- Free delivery above Rs. 999, else Rs. 49
+
+## Deploy to Vercel
+
+1. Push this repo to GitHub.
+2. Import the repo in Vercel.
+3. Add `MONGODB_URI` and `MONGODB_DB` in Vercel project settings.
+4. Deploy. Run `npm run seed` once against the production cluster if you want persisted products.
+
+## Notes
+
+- Money is shown in Indian format, e.g. Rs. 1,299 and Rs. 12,499.
+- Product images are stock photos from Unsplash and are used for the mock storefront.
+- Brand name GULLY GRAVITY and its marks are fictional.
