@@ -193,5 +193,70 @@
     "variants": ["Gold / Green", "Silver / Smoke"],
     "badge": "GOLDEN HOUR",
     "description": "Slim round metal frames with tinted lenses for golden-hour walks and train windows."
+  },
+  {
+    "id": "saffron-hoodie",
+    "brand": "GULLY GRAVITY",
+    "name": "Saffron Drop Hoodie",
+    "category": "Hoodies",
+    "price": 2299,
+    "mrp": 3799,
+    "image": "/products/saffron-hoodie.jpg",
+    "variantLabel": "Size",
+    "variants": ["S", "M", "L", "XL"],
+    "badge": "GEN-Z DROP",
+    "description": "A bright saffron hoodie with a boxy cut and a soft fleece lining for cold lanes."
+  },
+  {
+    "id": "neon-cargo",
+    "brand": "GULLY GRAVITY",
+    "name": "Neon Cargo Pants",
+    "category": "Bottoms",
+    "price": 2499,
+    "mrp": 3999,
+    "image": "/products/neon-cargo.jpg",
+    "variantLabel": "Waist",
+    "variants": ["28", "30", "32", "34", "36"],
+    "badge": "MAIN CHARACTER",
+    "description": "Baggy cargo pants with neon green panels and six deep pockets for everyday carry."
+  },
+  {
+    "id": "retro-sneaker",
+    "brand": "GULLY GRAVITY",
+    "name": "Retro Chunk Sneaker",
+    "category": "Footwear",
+    "price": 3299,
+    "mrp": 5499,
+    "image": "/products/retro-sneaker.jpg",
+    "variantLabel": "UK Size",
+    "variants": ["UK 6", "UK 7", "UK 8", "UK 9", "UK 10"],
+    "badge": "Y2K VIBES",
+    "description": "Chunky retro sneakers in white and electric pink with a bouncy sole."
+  },
+  {
+    "id": "bucket-hat",
+    "brand": "GULLY GRAVITY",
+    "name": "Bucket Hat Neon",
+    "category": "Accessories",
+    "price": 899,
+    "mrp": 1399,
+    "image": "/products/bucket-hat.jpg",
+    "variantLabel": "Colour",
+    "variants": ["Lavender", "Lime", "Black"],
+    "badge": "SUN SHIELD",
+    "description": "A soft bucket hat in lavender and lime for sunny walks and bad hair days."
+  },
+  {
+    "id": "graphic-oversized",
+    "brand": "KIIKII",
+    "name": "Graphic Oversized Tee",
+    "category": "Tees",
+    "price": 1499,
+    "mrp": 2299,
+    "image": "/products/graphic-oversized.jpg",
+    "variantLabel": "Size",
+    "variants": ["S", "M", "L", "XL"],
+    "badge": "Y2K PRINT",
+    "description": "An oversized tee with a bold Y2K-style print in cyan and pink."
   }
 ]

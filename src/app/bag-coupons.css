@@ -45,7 +45,7 @@
 }
 
 .page-title span {
-  background: linear-gradient(100deg, #c3b0ff, #57f2c4);
+  background: linear-gradient(100deg, #e9d5ff, #34d399);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -66,8 +66,8 @@
   gap: 4px;
   min-width: 96px;
   padding: 14px 20px;
-  background: rgba(143, 107, 255, 0.14);
-  border: 1px solid rgba(143, 107, 255, 0.35);
+  background: rgba(192, 132, 252, 0.14);
+  border: 1px solid rgba(192, 132, 252, 0.35);
   border-radius: 20px;
   line-height: 1;
 }
@@ -111,7 +111,7 @@
   margin-bottom: 8px;
   border: 1px solid rgba(255, 255, 255, 0.12);
   border-radius: 32px;
-  background: linear-gradient(150deg, rgba(143, 107, 255, 0.28), rgba(87, 242, 196, 0.14));
+  background: linear-gradient(150deg, rgba(192, 132, 252, 0.28), rgba(52, 211, 153, 0.14));
   color: var(--saffron-dark);
 }
 
@@ -316,7 +316,7 @@
 }
 
 .qty-stepper button:hover:not(:disabled) {
-  background: rgba(143, 107, 255, 0.25);
+  background: rgba(192, 132, 252, 0.25);
   color: #fff;
 }
 
@@ -377,7 +377,7 @@
   flex-direction: column;
   gap: 14px;
   padding: 22px;
-  background: linear-gradient(170deg, rgba(143, 107, 255, 0.12), rgba(20, 17, 44, 0.9) 42%);
+  background: linear-gradient(170deg, rgba(192, 132, 252, 0.12), rgba(20, 17, 44, 0.9) 42%);
   border: 1px solid rgba(255, 255, 255, 0.11);
   border-radius: 26px;
   box-shadow: var(--shadow-sm);
@@ -406,12 +406,12 @@
   background: rgba(61, 220, 151, 0.1);
   border-radius: 12px;
   font-size: 13px;
-  color: #6ff0b8;
+  color: #6ee7b7;
 }
 
 .saving-callout strong {
   font-weight: 800;
-  color: #9bf7d1;
+  color: #6ee7b7;
 }
 
 .coupon-teaser {
@@ -419,7 +419,7 @@
   align-items: center;
   gap: 11px;
   padding: 12px;
-  background: linear-gradient(120deg, #ffd25e, #ffb35e);
+  background: linear-gradient(120deg, #facc15, #ffb35e);
   border-radius: 16px;
   color: #221604;
   transition: transform 0.16s ease, box-shadow 0.16s ease;
@@ -488,7 +488,7 @@
   flex: none;
   border-radius: 10px;
   background: rgba(255, 255, 255, 0.06);
-  color: #6ff0b8;
+  color: #6ee7b7;
 }
 
 .applied-coupon.is-invalid .applied-coupon-icon {
@@ -506,7 +506,7 @@
   font-size: 9.5px;
   font-weight: 800;
   letter-spacing: 0.12em;
-  color: #6ff0b8;
+  color: #6ee7b7;
 }
 
 .applied-coupon.is-invalid .applied-coupon-label {
@@ -616,7 +616,7 @@
 }
 
 .breakdown .is-discount dd {
-  color: #6ff0b8;
+  color: #6ee7b7;
 }
 
 .breakdown-code {
@@ -650,7 +650,7 @@
   display: inline-block;
   padding: 3px 9px;
   border-radius: 999px;
-  background: rgba(87, 242, 196, 0.16);
+  background: rgba(52, 211, 153, 0.16);
   color: var(--lime);
   font-size: 10.5px;
   font-weight: 800;
@@ -763,8 +763,8 @@
 .manual-row input:focus {
   outline: none;
   border-color: var(--saffron);
-  background: rgba(143, 107, 255, 0.1);
-  box-shadow: 0 0 0 4px rgba(143, 107, 255, 0.18);
+  background: rgba(192, 132, 252, 0.1);
+  box-shadow: 0 0 0 4px rgba(192, 132, 252, 0.18);
 }
 
 .manual-row input[aria-invalid="true"] {
@@ -787,11 +787,11 @@
   padding: 26px;
   background:
     radial-gradient(420px 200px at 88% 0%, rgba(255, 255, 255, 0.22), transparent 60%),
-    linear-gradient(120deg, #8f6bff 0%, #b77bff 50%, #ff7aa8 100%);
+    linear-gradient(120deg, #c084fc 0%, #c084fc 50%, #ff2d7a 100%);
   border: 0;
   border-radius: 26px;
   color: #fff;
-  box-shadow: 0 26px 56px -26px rgba(143, 107, 255, 0.9);
+  box-shadow: 0 26px 56px -26px rgba(192, 132, 252, 0.9);
   overflow: hidden;
 }
 
@@ -928,8 +928,8 @@
 }
 
 .coupon-card.is-applied {
-  border-color: rgba(87, 242, 196, 0.55);
-  box-shadow: 0 24px 50px -26px rgba(87, 242, 196, 0.5);
+  border-color: rgba(52, 211, 153, 0.55);
+  box-shadow: 0 24px 50px -26px rgba(52, 211, 153, 0.5);
 }
 
 .coupon-card.is-locked {
@@ -973,7 +973,7 @@
   justify-content: center;
   gap: 4px;
   padding: 28px 16px 24px;
-  background: linear-gradient(160deg, #8f6bff, #6c4bf0);
+  background: linear-gradient(160deg, #c084fc, #7c3aed);
   color: #fff;
   text-align: center;
 }
@@ -998,7 +998,7 @@
 }
 
 .coupon-card.is-best .coupon-stub {
-  background: linear-gradient(160deg, #ffd25e, #ffab5e);
+  background: linear-gradient(160deg, #facc15, #ffab5e);
   color: #221604;
 }
 
@@ -1136,7 +1136,7 @@
 
 .coupon-saving {
   background: rgba(61, 220, 151, 0.1);
-  color: #6ff0b8;
+  color: #6ee7b7;
 }
 
 .coupon-actions {
@@ -1153,7 +1153,7 @@
   gap: 4px;
   padding: 6px 11px;
   border-radius: 999px;
-  background: rgba(87, 242, 196, 0.14);
+  background: rgba(52, 211, 153, 0.14);
   color: var(--lime);
   font-size: 11px;
   font-weight: 800;

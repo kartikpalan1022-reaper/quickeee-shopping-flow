@@ -8,9 +8,9 @@
   align-items: center;
   gap: 7px;
   padding: 9px 15px;
-  background: rgba(87, 242, 196, 0.12);
+  background: rgba(52, 211, 153, 0.12);
   color: var(--lime);
-  border: 1px solid rgba(87, 242, 196, 0.3);
+  border: 1px solid rgba(52, 211, 153, 0.3);
   border-radius: 999px;
   font-size: 11px;
   font-weight: 800;
@@ -92,7 +92,7 @@
   height: 40px;
   flex: none;
   border-radius: 13px;
-  background: linear-gradient(140deg, rgba(143, 107, 255, 0.35), rgba(87, 242, 196, 0.2));
+  background: linear-gradient(140deg, rgba(192, 132, 252, 0.35), rgba(52, 211, 153, 0.2));
   border: 1px solid rgba(255, 255, 255, 0.14);
   color: #fff;
   font-family: var(--font-display);
@@ -150,9 +150,9 @@
 }
 
 .choice-card.is-active {
-  background: rgba(143, 107, 255, 0.14);
-  border-color: rgba(143, 107, 255, 0.65);
-  box-shadow: 0 14px 30px -18px rgba(143, 107, 255, 0.9);
+  background: rgba(192, 132, 252, 0.14);
+  border-color: rgba(192, 132, 252, 0.65);
+  box-shadow: 0 14px 30px -18px rgba(192, 132, 252, 0.9);
 }
 
 .choice-card input {
@@ -360,8 +360,8 @@
 .field select:focus {
   outline: none;
   border-color: var(--saffron);
-  background: rgba(143, 107, 255, 0.08);
-  box-shadow: 0 0 0 4px rgba(143, 107, 255, 0.18);
+  background: rgba(192, 132, 252, 0.08);
+  box-shadow: 0 0 0 4px rgba(192, 132, 252, 0.18);
 }
 
 .field input[aria-invalid="true"],
@@ -381,8 +381,8 @@
 
 .prefix-input:focus-within {
   border-color: var(--saffron);
-  background: rgba(143, 107, 255, 0.08);
-  box-shadow: 0 0 0 4px rgba(143, 107, 255, 0.18);
+  background: rgba(192, 132, 252, 0.08);
+  box-shadow: 0 0 0 4px rgba(192, 132, 252, 0.18);
 }
 
 .prefix-input > span {
@@ -507,9 +507,9 @@
 }
 
 .pay-tab.is-active {
-  background: rgba(143, 107, 255, 0.15);
-  border-color: rgba(143, 107, 255, 0.7);
-  box-shadow: 0 14px 30px -18px rgba(143, 107, 255, 0.9);
+  background: rgba(192, 132, 252, 0.15);
+  border-color: rgba(192, 132, 252, 0.7);
+  box-shadow: 0 14px 30px -18px rgba(192, 132, 252, 0.9);
 }
 
 .pay-tab.is-disabled {
@@ -636,7 +636,7 @@
 
 .upi-app.is-active {
   border-color: var(--lime);
-  background: rgba(87, 242, 196, 0.1);
+  background: rgba(52, 211, 153, 0.1);
   color: #fff;
 }
 
@@ -708,7 +708,7 @@
   padding: 12px 16px;
   border: 1px solid rgba(255, 255, 255, 0.16);
   border-radius: 16px;
-  background: linear-gradient(135deg, #6c4bf0, #8f6bff);
+  background: linear-gradient(135deg, #7c3aed, #c084fc);
   color: #fff;
   text-align: left;
   transition: transform 0.16s ease, box-shadow 0.16s ease;
@@ -716,7 +716,7 @@
 
 .saved-card-chip:hover {
   transform: translateY(-2px);
-  box-shadow: 0 18px 36px -18px rgba(143, 107, 255, 0.9);
+  box-shadow: 0 18px 36px -18px rgba(192, 132, 252, 0.9);
 }
 
 .saved-card-chip--mastercard {
@@ -890,7 +890,7 @@
 .cod-panel > svg {
   flex: none;
   margin-top: 1px;
-  color: #6ff0b8;
+  color: #6ee7b7;
 }
 
 .cod-panel strong {
@@ -921,7 +921,7 @@
   flex-direction: column;
   gap: 13px;
   padding: 20px;
-  background: linear-gradient(170deg, rgba(143, 107, 255, 0.12), rgba(20, 17, 44, 0.9) 42%);
+  background: linear-gradient(170deg, rgba(192, 132, 252, 0.12), rgba(20, 17, 44, 0.9) 42%);
   border: 1px solid rgba(255, 255, 255, 0.11);
   border-radius: 26px;
   box-shadow: var(--shadow-sm);
@@ -1054,14 +1054,14 @@
 }
 
 .pay-btn:not(:disabled) {
-  background: linear-gradient(135deg, #6ff8cf, #35d9a6);
+  background: linear-gradient(135deg, #34d399, #22c55e);
   color: #06140f;
   border-color: transparent;
-  box-shadow: 0 16px 34px -14px rgba(87, 242, 196, 0.8);
+  box-shadow: 0 16px 34px -14px rgba(52, 211, 153, 0.8);
 }
 
 .pay-btn:not(:disabled):hover {
-  background: linear-gradient(135deg, #86fbd9, #47e6b4);
+  background: linear-gradient(135deg, #6ee7b7, #4ade80);
   filter: none;
 }
 
@@ -1125,16 +1125,16 @@
   height: 106px;
   margin-bottom: 12px;
   border-radius: 50%;
-  background: linear-gradient(140deg, #6ff8cf, #8f6bff);
+  background: linear-gradient(140deg, #34d399, #c084fc);
   color: #0b0a1c;
-  box-shadow: 0 26px 54px -18px rgba(143, 107, 255, 0.9), 0 0 70px -10px rgba(87, 242, 196, 0.55);
+  box-shadow: 0 26px 54px -18px rgba(192, 132, 252, 0.9), 0 0 70px -10px rgba(52, 211, 153, 0.55);
   animation: burst-pop 0.55s cubic-bezier(0.2, 1.4, 0.4, 1) both;
 }
 
 .success-burst-ring {
   position: absolute;
   inset: -12px;
-  border: 2px solid rgba(87, 242, 196, 0.6);
+  border: 2px solid rgba(52, 211, 153, 0.6);
   border-radius: 50%;
   animation: burst-ring 1.2s ease-out 0.2s both;
 }
@@ -1161,7 +1161,7 @@
 }
 
 .success-title span {
-  background: linear-gradient(100deg, #c3b0ff, #57f2c4);
+  background: linear-gradient(100deg, #e9d5ff, #34d399);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -1230,7 +1230,7 @@
 }
 
 .success-meta-cell--amount {
-  background: linear-gradient(150deg, rgba(87, 242, 196, 0.22), rgba(143, 107, 255, 0.16));
+  background: linear-gradient(150deg, rgba(52, 211, 153, 0.22), rgba(192, 132, 252, 0.16));
 }
 
 .success-meta-cell--amount dd {
@@ -1305,7 +1305,7 @@
 .count-pill {
   padding: 4px 11px;
   border-radius: 999px;
-  background: rgba(87, 242, 196, 0.14);
+  background: rgba(52, 211, 153, 0.14);
   color: var(--lime);
   font-size: 11px;
   font-weight: 800;
@@ -1394,7 +1394,7 @@
 }
 
 .success-breakdown .is-discount span:last-child {
-  color: #6ff0b8;
+  color: #6ee7b7;
   font-weight: 700;
 }
 
@@ -1432,7 +1432,7 @@
   gap: 3px;
   padding: 16px;
   margin-bottom: 14px;
-  background: linear-gradient(140deg, rgba(87, 242, 196, 0.2), rgba(143, 107, 255, 0.18));
+  background: linear-gradient(140deg, rgba(52, 211, 153, 0.2), rgba(192, 132, 252, 0.18));
   border: 1px solid rgba(255, 255, 255, 0.12);
   border-radius: 18px;
 }

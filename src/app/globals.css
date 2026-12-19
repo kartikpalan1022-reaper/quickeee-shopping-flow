@@ -12,21 +12,22 @@
   --paper: #14112c;
   --paper-2: #1c1840;
   --paper-warm: #0b0a1c;
-  --saffron: #8f6bff;
-  --saffron-dark: #c3b0ff;
-  --lime: #57f2c4;
-  --pink: #ff7aa8;
-  --sky: #7cc7ff;
-  --sun: #ffd25e;
-  --red: #ff6b6b;
-  --green: #3ddc97;
+  --saffron: #c084fc;
+  --saffron-dark: #e9d5ff;
+  --lime: #34d399;
+  --pink: #ff2d7a;
+  --sky: #38bdf8;
+  --sun: #facc15;
+  --red: #ff5c8a;
+  --green: #4ade80;
+  --neon: #a3e635;
   --on-accent: #100d24;
   --border: rgba(255, 255, 255, 0.09);
   --border-strong: rgba(255, 255, 255, 0.16);
   --line: 1px solid var(--border);
   --shadow: 0 30px 70px -30px rgba(0, 0, 0, 0.85);
   --shadow-sm: 0 16px 38px -22px rgba(0, 0, 0, 0.7);
-  --glow: 0 0 80px -18px rgba(143, 107, 255, 0.55);
+  --glow: 0 0 80px -18px rgba(192, 132, 252, 0.6);
   --radius: 24px;
   --radius-sm: 14px;
   --font-display: var(--font-sora), "Avenir Next", "Segoe UI", sans-serif;
@@ -49,8 +50,9 @@ html {
 body {
   margin: 0;
   background:
-    radial-gradient(900px 620px at 88% -8%, rgba(143, 107, 255, 0.2), transparent 62%),
-    radial-gradient(720px 520px at -12% 32%, rgba(87, 242, 196, 0.09), transparent 60%),
+    radial-gradient(900px 620px at 88% -8%, rgba(192, 132, 252, 0.28), transparent 62%),
+    radial-gradient(720px 520px at -12% 32%, rgba(255, 45, 122, 0.12), transparent 60%),
+    radial-gradient(600px 400px at 50% 110%, rgba(52, 211, 153, 0.12), transparent 60%),
     var(--paper-warm);
   background-attachment: fixed;
   color: var(--ink);
@@ -166,7 +168,7 @@ ul, ol {
 }
 
 .section-title span {
-  background: linear-gradient(100deg, #c3b0ff, #57f2c4);
+  background: linear-gradient(100deg, #d8b4fe, #34d399);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -217,26 +219,26 @@ ul, ol {
 
 .btn-dark {
   border-color: transparent;
-  background: linear-gradient(135deg, #9d7bff, #6c4bf0);
+  background: linear-gradient(135deg, #c084fc, #7c3aed);
   color: #fff;
-  box-shadow: 0 14px 30px -14px rgba(143, 107, 255, 0.9);
+  box-shadow: 0 14px 30px -14px rgba(192, 132, 252, 0.9);
 }
 
 .btn-dark:hover:not(:disabled) {
   background: linear-gradient(135deg, #ab8dff, #7a5bff);
-  box-shadow: 0 18px 36px -14px rgba(143, 107, 255, 0.95);
+  box-shadow: 0 18px 36px -14px rgba(192, 132, 252, 0.95);
 }
 
 .btn-primary {
   border-color: transparent;
-  background: linear-gradient(135deg, #6ff8cf, #35d9a6);
+  background: linear-gradient(135deg, #34d399, #22c55e);
   color: #06140f;
-  box-shadow: 0 14px 30px -14px rgba(87, 242, 196, 0.75);
+  box-shadow: 0 14px 30px -14px rgba(52, 211, 153, 0.75);
 }
 
 .btn-primary:hover:not(:disabled) {
-  background: linear-gradient(135deg, #86fbd9, #47e6b4);
-  box-shadow: 0 18px 36px -14px rgba(87, 242, 196, 0.85);
+  background: linear-gradient(135deg, #6ee7b7, #4ade80);
+  box-shadow: 0 18px 36px -14px rgba(52, 211, 153, 0.85);
 }
 
 .btn-paper {
@@ -311,7 +313,7 @@ ul, ol {
 /* ---------- Ticker ---------- */
 
 .ticker {
-  background: linear-gradient(90deg, #8f6bff, #ff7aa8 48%, #ffd25e);
+  background: linear-gradient(90deg, #c084fc, #ff2d7a 40%, #facc15 75%, #34d399);
   color: var(--on-accent);
   overflow: hidden;
   padding: 8px 0;
@@ -383,7 +385,7 @@ ul, ol {
   place-items: center;
   width: 40px;
   height: 40px;
-  background: linear-gradient(135deg, #a88cff, #57f2c4);
+  background: linear-gradient(135deg, #a88cff, #34d399);
   border-radius: 13px;
   color: #0b0a1c;
   font-family: var(--font-display);
@@ -391,7 +393,7 @@ ul, ol {
   font-weight: 800;
   line-height: 1;
   letter-spacing: -0.04em;
-  box-shadow: 0 10px 24px -10px rgba(143, 107, 255, 0.9);
+  box-shadow: 0 10px 24px -10px rgba(192, 132, 252, 0.9);
 }
 
 .logo-copy {
@@ -495,9 +497,9 @@ ul, ol {
   position: relative;
   overflow: hidden;
   background:
-    radial-gradient(700px 460px at 80% 28%, rgba(143, 107, 255, 0.42), transparent 64%),
-    radial-gradient(540px 400px at 8% 96%, rgba(87, 242, 196, 0.2), transparent 66%),
-    linear-gradient(165deg, #19153a 0%, #0e0c22 68%);
+    radial-gradient(700px 460px at 80% 28%, rgba(192, 132, 252, 0.45), transparent 64%),
+    radial-gradient(540px 400px at 8% 96%, rgba(255, 45, 122, 0.18), transparent 66%),
+    linear-gradient(165deg, #1f1340 0%, #0e0c22 68%);
   border-bottom: 1px solid var(--border);
 }
 
@@ -568,7 +570,7 @@ ul, ol {
 
 .hero-line--marker {
   display: inline-block;
-  background: linear-gradient(110deg, #ffd25e 0%, #ff9a6b 42%, #ff7aa8 100%);
+  background: linear-gradient(110deg, #facc15 0%, #ff6b35 42%, #ff2d7a 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -589,7 +591,7 @@ ul, ol {
 }
 
 .hero-actions .btn-dark {
-  box-shadow: 0 18px 40px -14px rgba(143, 107, 255, 0.95);
+  box-shadow: 0 18px 40px -14px rgba(192, 132, 252, 0.95);
 }
 
 .hero-stats {
@@ -658,7 +660,7 @@ ul, ol {
   height: 82%;
   transform: rotate(-2deg);
   z-index: 2;
-  box-shadow: 0 40px 80px -30px rgba(0, 0, 0, 0.9), 0 0 90px -16px rgba(143, 107, 255, 0.65);
+  box-shadow: 0 40px 80px -30px rgba(0, 0, 0, 0.9), 0 0 90px -16px rgba(192, 132, 252, 0.65);
 }
 
 .hero-card-tag {
@@ -706,7 +708,7 @@ ul, ol {
   height: 54%;
   transform: rotate(4deg);
   z-index: 1;
-  box-shadow: 0 40px 80px -30px rgba(0, 0, 0, 0.9), 0 0 80px -18px rgba(87, 242, 196, 0.5);
+  box-shadow: 0 40px 80px -30px rgba(0, 0, 0, 0.9), 0 0 80px -18px rgba(52, 211, 153, 0.5);
 }
 
 .hero-mini-tag {
@@ -887,8 +889,8 @@ ul, ol {
 .search-box input:focus {
   outline: none;
   border-color: var(--saffron);
-  background: rgba(143, 107, 255, 0.08);
-  box-shadow: 0 0 0 4px rgba(143, 107, 255, 0.18);
+  background: rgba(192, 132, 252, 0.08);
+  box-shadow: 0 0 0 4px rgba(192, 132, 252, 0.18);
 }
 
 .search-box input::-webkit-search-cancel-button {
@@ -1003,7 +1005,7 @@ ul, ol {
 .select-field select:focus {
   outline: none;
   border-color: var(--saffron);
-  box-shadow: 0 0 0 4px rgba(143, 107, 255, 0.18);
+  box-shadow: 0 0 0 4px rgba(192, 132, 252, 0.18);
 }
 
 .results-line {
@@ -1037,12 +1039,13 @@ ul, ol {
   border-radius: 26px;
   overflow: hidden;
   transition: transform 0.24s ease, box-shadow 0.24s ease, border-color 0.24s ease;
+  border: 2px solid rgba(192, 132, 252, 0.22);
 }
 
 .product-card:hover {
   transform: translateY(-6px);
-  border-color: rgba(143, 107, 255, 0.45);
-  box-shadow: 0 32px 60px -28px rgba(0, 0, 0, 0.95), 0 0 0 1px rgba(143, 107, 255, 0.2);
+  border-color: rgba(192, 132, 252, 0.45);
+  box-shadow: 0 32px 60px -28px rgba(0, 0, 0, 0.95), 0 0 0 1px rgba(192, 132, 252, 0.2);
 }
 
 .card-media {
@@ -1088,6 +1091,7 @@ ul, ol {
   font-weight: 800;
   letter-spacing: 0.11em;
   text-transform: uppercase;
+  transform: rotate(-4deg);
 }
 
 .wish-btn {
@@ -1154,7 +1158,7 @@ ul, ol {
   font-weight: 800;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: #7ef0cd;
+  color: #67e8f9;
 }
 
 .card-cat {
@@ -1290,9 +1294,9 @@ ul, ol {
   place-items: center;
   width: 68px;
   height: 68px;
-  border: 1px solid rgba(143, 107, 255, 0.35);
+  border: 1px solid rgba(192, 132, 252, 0.35);
   border-radius: 50%;
-  background: rgba(143, 107, 255, 0.16);
+  background: rgba(192, 132, 252, 0.16);
   color: var(--saffron-dark);
   margin-bottom: 4px;
 }
@@ -1334,7 +1338,7 @@ ul, ol {
   background: var(--paper);
   border: 1px solid rgba(255, 255, 255, 0.12);
   border-radius: 30px;
-  box-shadow: 0 50px 100px -30px #000, 0 0 110px -36px rgba(143, 107, 255, 0.6);
+  box-shadow: 0 50px 100px -30px #000, 0 0 110px -36px rgba(192, 132, 252, 0.6);
   animation: sheet-in 0.26s cubic-bezier(0.2, 0.9, 0.3, 1.05);
 }
 
@@ -1414,7 +1418,7 @@ ul, ol {
   font-size: 12px;
   font-weight: 700;
   color: var(--lime);
-  background: rgba(87, 242, 196, 0.12);
+  background: rgba(52, 211, 153, 0.12);
   padding: 4px 10px;
   border-radius: 999px;
 }
@@ -1457,7 +1461,7 @@ ul, ol {
 }
 
 .variant-option:hover {
-  background: rgba(143, 107, 255, 0.18);
+  background: rgba(192, 132, 252, 0.18);
   border-color: var(--saffron);
 }
 
@@ -1594,13 +1598,13 @@ ul, ol {
 .footer-note {
   display: inline-block;
   padding: 6px 12px;
-  border: 1px solid rgba(87, 242, 196, 0.3);
+  border: 1px solid rgba(52, 211, 153, 0.3);
   border-radius: 999px;
-  background: rgba(87, 242, 196, 0.08);
+  background: rgba(52, 211, 153, 0.08);
   font-size: 11.5px;
   font-weight: 700;
   letter-spacing: 0.03em;
-  color: #7ef0cd;
+  color: #67e8f9;
 }
 
 .footer-links {

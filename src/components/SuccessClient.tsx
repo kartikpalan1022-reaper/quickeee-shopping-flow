@@ -20,7 +20,7 @@ import { clearLastOrder, readLastOrder } from "@/lib/client-storage";
 import { formatDate, formatDateTime, formatINR } from "@/lib/format";
 import type { Order } from "@/lib/types";
 
-const CONFETTI_COLORS = ["#8f6bff", "#57f2c4", "#ffd25e", "#ff7aa8", "#f5f2ff"];
+const CONFETTI_COLORS = ["#c084fc", "#34d399", "#facc15", "#ff2d7a", "#f5f2ff"];
 const CONFETTI = Array.from({ length: 22 }, (_, index) => ({
   left: (index * 37 + 7) % 100,
   delay: (index % 7) * 0.16,
