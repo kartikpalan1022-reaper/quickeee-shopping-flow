@@ -29,7 +29,7 @@
   --glow: 0 0 80px -18px rgba(143, 107, 255, 0.55);
   --radius: 24px;
   --radius-sm: 14px;
-  --font-display: var(--font-syne), "Avenir Next", "Segoe UI", sans-serif;
+  --font-display: var(--font-sora), "Avenir Next", "Segoe UI", sans-serif;
   --font-body: var(--font-dm-sans), system-ui, -apple-system, "Segoe UI", sans-serif;
   --header-h: 72px;
 }

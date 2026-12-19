@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { DM_Sans, Syne } from "next/font/google";
+import { DM_Sans, Sora } from "next/font/google";
 import type { ReactNode } from "react";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
@@ -10,10 +10,10 @@ import "./globals.css";
 import "./bag-coupons.css";
 import "./checkout-success.css";
 
-const displayFont = Syne({
+const displayFont = Sora({
   weight: ["600", "700", "800"],
   subsets: ["latin"],
-  variable: "--font-syne",
+  variable: "--font-sora",
   display: "swap",
 });
 
