@@ -16,14 +16,6 @@ function productOperations() {
   }));
 }
 
-async function seedIntoDatabase(): Promise<void> {
-  const db = await getDb();
-  if (!db) return;
-  const collection = db.collection("products");
-  await collection.createIndex({ id: 1 }, { unique: true });
-  await collection.bulkWrite(productOperations());
-}
-
 /**
  * Reads products from MongoDB. If MONGODB_URI is not configured, the same
  * seed catalogue is returned so the UI is still usable for local review.

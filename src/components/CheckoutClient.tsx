@@ -36,7 +36,6 @@ import { getDeliverySlots } from "@/lib/delivery";
 import { formatINR } from "@/lib/format";
 import {
   BANKS,
-  detectCardNetwork,
   digitsOnly,
   formatCardNumberInput,
   formatExpiryInput,
