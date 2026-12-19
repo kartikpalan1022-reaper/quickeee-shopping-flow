@@ -53,6 +53,14 @@ Test payment details (mock only):
 - COD is blocked above Rs. 5,000
 - Free delivery above Rs. 999, else Rs. 49
 
+## Cloudinary images (optional)
+
+1. Create a free Cloudinary account.
+2. Add `CLOUDINARY_CLOUD_NAME`, `CLOUDINARY_API_KEY` and `CLOUDINARY_API_SECRET` to `.env.local`.
+3. Run `node scripts/upload-images.mjs`. It uploads the 15 images and rewrites `data/products.json`.
+4. Run `npm run seed` again so MongoDB stores the new image URLs.
+5. Add the same three variables to Vercel if you want them in production.
+
 ## Deploy to Vercel
 
 1. Push this repo to GitHub.
