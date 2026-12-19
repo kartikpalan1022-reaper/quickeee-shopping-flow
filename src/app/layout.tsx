@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     template: "%s · GULLY GRAVITY",
   },
   description:
-    "GULLY GRAVITY is a bold Indian streetwear storefront: 15 pieces, live coupons, a persistent bag and a fully mocked checkout for the Quickeee engineering assignment.",
+    "GULLY GRAVITY is a bold Indian streetwear storefront: 20 pieces, live coupons, a persistent bag and a fully mocked checkout for the Quickeee engineering assignment.",
 };
 
 export const viewport: Viewport = {

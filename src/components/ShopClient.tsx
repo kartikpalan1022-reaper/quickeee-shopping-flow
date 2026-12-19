@@ -49,7 +49,7 @@ function ShopHero() {
         <div className="hero-copy">
           <p className="hero-eyebrow">
             <span className="hero-eyebrow-dot" aria-hidden="true" />
-            DROP 01 · 15 PIECES · WINTER 2026
+            DROP 01 · 20 PIECES · WINTER 2026
           </p>
           <h1 className="hero-title" id="hero-title">
             <span className="hero-line">WEAR THE</span>
@@ -72,7 +72,7 @@ function ShopHero() {
           <dl className="hero-stats">
             <div>
               <dt>Pieces in drop</dt>
-              <dd>15</dd>
+              <dd>20</dd>
             </div>
             <div>
               <dt>Free delivery above</dt>
