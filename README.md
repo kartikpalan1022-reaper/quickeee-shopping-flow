@@ -23,7 +23,7 @@ The assignment says "No backend". This project adds MongoDB Atlas through server
 npm install
 cp .env.example .env.local
 # add your MongoDB Atlas URI to .env.local
-npm run seed        # optional, seeds 15 products
+npm run seed        # optional, seeds 20 products
 npm run dev         # http://localhost:3000
 ```
 
@@ -41,7 +41,7 @@ npm run dev         # http://localhost:3000
 
 ## Demo data
 
-- 15 products in `data/products.json` with image, brand, name, price, MRP and discount %.
+- 20 products in `data/products.json` with image, brand, name, price, MRP and discount %.
 - 6 coupons in `data/coupons.json`: `GULLY200`, `FIRSTCHAOS`, `STREET15`, `TOOFAN500`, `CHAI100`, expired `REPUBLIC26`.
 
 Test payment details (mock only):
@@ -57,7 +57,7 @@ Test payment details (mock only):
 
 1. Create a free Cloudinary account.
 2. Add `CLOUDINARY_CLOUD_NAME`, `CLOUDINARY_API_KEY` and `CLOUDINARY_API_SECRET` to `.env.local`.
-3. Run `node scripts/upload-images.mjs`. It uploads the 15 images and rewrites `data/products.json`.
+3. Run `node scripts/upload-images.mjs`. It uploads the 20 images and rewrites `data/products.json`.
 4. Run `npm run seed` again so MongoDB stores the new image URLs.
 5. Add the same three variables to Vercel if you want them in production.
 
@@ -67,6 +67,18 @@ Test payment details (mock only):
 2. Import the repo in Vercel.
 3. Add `MONGODB_URI` and `MONGODB_DB` in Vercel project settings.
 4. Deploy. Run `npm run seed` once against the production cluster if you want persisted products.
+
+## Screenshots
+
+All five screens captured on desktop (`1280×900`) and mobile (`390×844`):
+
+| Screen | Desktop | Mobile |
+| --- | :---: | :---: |
+| **1. Listing** | ![Listing desktop](screenshots/01-listing-desktop.png) | <img src="screenshots/01-listing-mobile.png" alt="Listing mobile" width="220" /> |
+| **2. Bag** | ![Bag desktop](screenshots/02-bag-desktop.png) | <img src="screenshots/02-bag-mobile.png" alt="Bag mobile" width="220" /> |
+| **3. Coupons** | ![Coupons desktop](screenshots/03-coupons-desktop.png) | <img src="screenshots/03-coupons-mobile.png" alt="Coupons mobile" width="220" /> |
+| **4. Checkout & Payment** | ![Checkout desktop](screenshots/04-checkout-desktop.png) | <img src="screenshots/04-checkout-mobile.png" alt="Checkout mobile" width="220" /> |
+| **5. Order Confirmed** | ![Success desktop](screenshots/05-success-desktop.png) | <img src="screenshots/05-success-mobile.png" alt="Success mobile" width="220" /> |
 
 ## Notes
 
