@@ -4,6 +4,7 @@ A five-screen shopping flow built for the Quickeee engineering assignment.
 
 Store: **GULLY GRAVITY**, an original Indian streetwear store. Screens: listing, bag, coupons, checkout/payment, success.
 
+Live site: https://quickeee-shopping-flow-one.vercel.app
 Live repo: https://github.com/kartikpalan1022-reaper/quickeee-shopping-flow
 
 ## Stack
